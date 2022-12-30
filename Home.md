@@ -1,6 +1,6 @@
 # Welcome to Tindev! This documentation explains the different pages and their purpose within the Tindev platform. 
 
-Existing pages:
+## Existing pages:
 1. **Landing** ([tindev.com](tindev.com))
 2. **Onboarding** ([tindev/onboarding.com](tindev/onboarding.com))
 3. **Database** allowing search and filtering of all vacancies found by Tindev ([tindev/database.com](tindev/database.com))
